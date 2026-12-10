@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Reconcile FRISM trip tables",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/reconcile_frism_trip_tables.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "--source",
+                "\\\\modelstation1\\c$\\workspace\\FRISM_trips_original.h5",
+                "--target",
+                "\\\\modelstation4\\c$\\workspace\\sc_daysim_23_TEST\\outputs\\trucks\\truck_trips.h5",
+                "--output",
+                "\\\\modelstation1\\c$\\workspace\\soundcast_daysim_with_FRISM_2023\\FRISM_trips_reconciled_12_10_4.h5"
+            ]
+        }
+    ]
+}
